@@ -89,8 +89,8 @@ modules:
       - yandex-browser.rpm
     sources:
       - type: file
-        url: https://repo.yandex.ru/yandex-browser/rpm/flatpak/x86_64/yandex-browser-stable-26.11.1.1111-1.x86_64.rpm
-        sha256: 1d9d6f7b9c66b9cb4ee384f16d0a2e56e82899d361b9e8b1e7a906ec346bd471
+        url: https://repo.yandex.ru/yandex-browser/rpm/flatpak/x86_64/yandex-browser-stable-26.12.1.2535-1.x86_64.rpm
+        sha256: 03f08d2ddc4b7e776a21baaf2b5fa7a148526477ea3002dd570a0271863ecd96
         dest-filename: yandex-browser.rpm
         only-arches: [x86_64]
         x-checker-data:
